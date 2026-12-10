@@ -224,3 +224,22 @@ nav a:hover {
     border-radius: 5px;
     margin: 15px auto 25px;
 }
+
+/* FOOTER LOGOS */
+
+.footer-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.footer-logo {
+    width: 50px;
+    height: auto;
+}
+
+.footer-text {
+    text-align: center;
+}
