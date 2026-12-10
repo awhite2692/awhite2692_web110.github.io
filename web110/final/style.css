@@ -212,3 +212,15 @@ nav a:hover {
     border: 0;
     border-radius: 5px;
 }
+
+/* UTILIZATION PAGE IMAGES */
+
+.utilization-image {
+    display: block;
+    width: 100%;
+    max-width: 750px;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 5px;
+    margin: 15px auto 25px;
+}
