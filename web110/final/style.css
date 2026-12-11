@@ -245,3 +245,82 @@ nav a.active {
 .footer-text {
     text-align: center;
 }
+/* CONTACT FORM FIELDS */
+
+#contact-form label {
+    display: block;
+    margin-top: 20px;
+    margin-bottom: 6px;
+    font-weight: bold;
+    color: #203653;
+    text-align: center;
+}
+
+#contact-form input,
+#contact-form textarea {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin: 0;
+    border: 1px solid #C99B70;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1em;
+}
+
+#contact-form textarea {
+    resize: vertical;
+}
+
+/* CONTACT FORM BUTTONS */
+
+#contact-form button {
+    background-color: #203653;
+    color: #E2C9A5;
+    border: none;
+    padding: 12px 22px;
+    margin: 20px 10px 0 0;
+    border-radius: 5px;
+    font-size: 1em;
+    font-weight: bold;
+    cursor: pointer;
+}
+/* INTERNATIONAL PHONE INPUT */
+
+.phone-input {
+    display: flex;
+    gap: 10px;
+    align-items: stretch;
+}
+
+.phone-input select {
+    width: 220px;
+    padding: 12px;
+    border: 1px solid #C99B70;
+    border-radius: 4px;
+    font-size: 1em;
+    background-color: white;
+}
+
+.phone-input input {
+    flex: 1;
+    min-width: 0;
+}
+/* QUESTION MARK IMAGE */
+
+.question-image {
+    display: block;
+    width: 500px;
+    height: auto;
+    margin: 20px auto;
+}
+/* SENT PAGE IMAGE */
+
+.answer-image {
+    display: block;
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    margin: 25px auto;
+}
