@@ -276,9 +276,7 @@ nav a.active {
 /* CONTACT FORM BUTTONS */
 
 #contact-form button {
-    background-color: #203653;
-    color: #E2C9A5;
-    border: none;
+    border: 2px solid #203653;
     padding: 12px 22px;
     margin: 20px 10px 0 0;
     border-radius: 5px;
@@ -286,6 +284,21 @@ nav a.active {
     font-weight: bold;
     cursor: pointer;
 }
+
+/* CLEAR FORM BUTTON */
+
+#contact-form button[type="reset"] {
+    background-color: #C99B70;
+    color: #203653;
+}
+
+/* SUBMIT BUTTON */
+
+#contact-form button[type="submit"] {
+    background-color: #203653;
+    color: #E2C9A5;
+}
+
 /* INTERNATIONAL PHONE INPUT */
 
 .phone-input {
