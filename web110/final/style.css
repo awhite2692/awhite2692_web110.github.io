@@ -420,3 +420,45 @@ nav a.active {
         grid-template-columns: 1fr;
     }
 }
+/* VILT SESSION WORKFLOW */
+
+.vilt-workflow {
+    max-width: 1000px;
+    margin: 50px auto;
+}
+
+.vilt-workflow > p {
+    text-align: center;
+    max-width: 850px;
+    margin: 20px auto 35px;
+}
+
+.workflow-step {
+    border: 1px solid #D5D1C7;
+    border-radius: 10px;
+    padding: 25px;
+    margin: 35px 0;
+    text-align: center;
+}
+
+.workflow-step h3 {
+    color: #203653;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.workflow-image {
+    display: block;
+    width: 100%;
+    max-width: 900px;
+    height: auto;
+    margin: 0 auto 20px;
+    border-radius: 6px;
+}
+
+.workflow-step p {
+    max-width: 850px;
+    margin: 0 auto;
+    text-align: left;
+    line-height: 1.6;
+}
