@@ -23,7 +23,13 @@ contactForm.addEventListener("submit", function(event) {
     // Prevent the browser from reloading the page
     event.preventDefault();
 
-    // Open the confirmation page
-    window.location.href = "sent.html";
+    // Play the confirmation sound
+    const sentSound = new Audio("audio/StreamSent.mp3");
+    sentSound.play().catch(() => {});
+
+    // Open the confirmation page after a brief moment
+    setTimeout(() => {
+        window.location.href = "sent.html";
+    }, 700);
 
 });

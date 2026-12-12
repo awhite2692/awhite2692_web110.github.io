@@ -152,34 +152,52 @@ footer p {
     }
 }
 
-/* NAVIGATION BAR */
+/* WOODEN BRIDGE NAVIGATION */
 
 nav {
     background-color: #E2C9A5;
-    padding: 10px;
     margin-top: 20px;
-    border-radius: 5px;
+    padding: 5px 0;
+    border-top: 5px solid #A97950;
+    border-bottom: 5px solid #A97950;
     display: flex;
     justify-content: center;
-    gap: 35px;
+    gap: 0;
 }
 
+/* BRIDGE PLANKS */
+
 nav a {
+    flex: 1;
     color: #203653;
     text-decoration: none;
     font-weight: bold;
     font-size: 1.0em;
-    padding: 5px 10px;
+    padding: 10px 5px;
+    border-left: 2px solid #B18A60;
+    border-right: 2px solid #B18A60;
+    text-align: center;
 }
+
+/* BLANK END PLANKS */
+
+nav::before,
+nav::after {
+    content: "";
+    flex: 0 0 30px;
+    background-color: #E2C9A5;
+}
+
+/* HOVER EFFECT */
 
 nav a:hover {
     background-color: #C99B70;
-    border-radius: 4px;
 }
+
+/* ACTIVE PAGE */
 
 nav a.active {
     background-color: #C99B70;
-    border-radius: 4px;
     color: #203653;
 }
 
