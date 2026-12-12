@@ -297,6 +297,7 @@ nav a.active {
 #contact-form button[type="submit"] {
     background-color: #203653;
     color: #E2C9A5;
+    border: 2px solid #C99B70;
 }
 
 /* INTERNATIONAL PHONE INPUT */
