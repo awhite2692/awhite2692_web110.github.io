@@ -16,20 +16,51 @@ contactForm.addEventListener("reset", function(event) {
 
 });
 
-// REDIRECT AFTER SUBMISSION
+// SUBMIT FORM THROUGH FORMSPREE
 
-contactForm.addEventListener("submit", function(event) {
+contactForm.addEventListener("submit", async function(event) {
 
-    // Prevent the browser from reloading the page
     event.preventDefault();
 
-    // Play the confirmation sound
-    const sentSound = new Audio("audio/StreamSent.mp3");
-    sentSound.play().catch(() => {});
+    const submitButton = contactForm.querySelector(
+        'button[type="submit"]'
+    );
 
-    // Open the confirmation page after a brief moment
-    setTimeout(() => {
-        window.location.href = "sent.html";
-    }, 700);
+    submitButton.disabled = true;
+
+    try {
+
+        const response = await fetch(contactForm.action, {
+            method: "POST",
+            body: new FormData(contactForm),
+            headers: {
+                "Accept": "application/json"
+            }
+        });
+
+        if (response.ok) {
+
+            // Play the confirmation sound
+            const sentSound = new Audio("audio/StreamSent.mp3");
+            sentSound.play().catch(() => {});
+
+            // Open confirmation page
+            setTimeout(() => {
+                window.location.href = "sent.html";
+            }, 700);
+
+        } else {
+
+            alert("Sorry, your message could not be sent. Please try again.");
+            submitButton.disabled = false;
+
+        }
+
+    } catch (error) {
+
+        alert("Unable to send your message. Please check your connection and try again.");
+        submitButton.disabled = false;
+
+    }
 
 });
